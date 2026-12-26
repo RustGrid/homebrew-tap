@@ -1,8 +1,8 @@
 class RustgridAgent < Formula
   desc "Run Codex against RustGrid tickets and publish GitHub pull requests"
   homepage "https://github.com/RustGrid/rustgrid-agent"
-  url "https://github.com/RustGrid/rustgrid-agent/releases/download/v1.29.1/rustgrid-agent-1.29.1.crate"
-  sha256 "af9b0181279380967b3d54e819219c284c115f91b15b1e283b34b69c42c05230"
+  url "https://github.com/RustGrid/rustgrid-agent/releases/download/v1.29.2/rustgrid-agent-1.29.2.crate"
+  sha256 "51908abac0ba2274095c2f3348246aec51f16b7505656b87b990d11fce800b91"
   license "MIT"
 
   depends_on "rust" => :build
